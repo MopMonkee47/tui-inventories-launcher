@@ -1,0 +1,48 @@
+{
+  "custom_fields": [],
+  "theme_color": "cyan",
+  "program_name": "New Inventory",
+  "subtitle": "Track your inventory",
+  "po_enabled": true,
+  "monetization_enabled": true,
+  "color_critical_enabled": true,
+  "delete_confirm_enabled": true,
+  "hide_zero_qty_enabled": true,
+  "auto_delete_zero_enabled": false,
+  "sale_enabled": true,
+  "date_format": "%m/%d/%Y",
+  "columns": [
+    {
+      "key": "name",
+      "width": 24,
+      "align": "left"
+    },
+    {
+      "key": "quantity",
+      "width": 6,
+      "align": "right"
+    },
+    {
+      "key": "cost",
+      "width": 12,
+      "align": "center"
+    },
+    {
+      "key": "location",
+      "width": 10,
+      "align": "left"
+    },
+    {
+      "key": "description",
+      "width": 20,
+      "align": "left"
+    }
+  ],
+  "input_fields": [
+    "name",
+    "quantity",
+    "description",
+    "location",
+    "cost"
+  ]
+}

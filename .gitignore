@@ -1,0 +1,12 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local inventory data: these change as you use the app and hold personal
+# records, so they stay out of version control.
+*.db
+*.db.bak
+inventory_sales.log
+/Andrew Resell/
+/MovieDataBase/
+/Video Games/
